@@ -70,9 +70,9 @@ pyobjc-framework-UniformTypeIdentifiers==13.1
 pyobjc-framework-WebKit==13.1
 pyparsing==3.3.3
 python-dotenv==1.2.4
-python-engineio==4.15.1
+python-engineio==4.15.2
 python-multipart==0.0.34
-python-socketio==5.18.1
+python-socketio==5.19.0
 pywebview==6.2.1
 PyYAML==6.0.4
 requests==2.34.2
