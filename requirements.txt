@@ -22,7 +22,7 @@ customtkinter==6.0.0
 darkdetect==0.8.0
 docutils==0.23.1
 Eel==0.18.2
-fastapi==0.168.0
+fastapi==0.168.1
 frozenlist==1.8.0
 future==1.0.0
 gevent==26.9.0
@@ -73,9 +73,9 @@ pyparsing==3.3.3
 python-dotenv==1.2.4
 python-engineio==4.15.3
 python-multipart==0.0.34
-python-socketio==5.19.1
+python-socketio==5.20.0
 pywebview==6.2.1
-PyYAML==6.0.4
+PyYAML==6.0.5
 requests==2.34.2
 requests-toolbelt==1.0.0
 setuptools==84.2.1
@@ -88,7 +88,7 @@ truststore==0.10.5
 typing-inspection==0.4.5
 typing_extensions==4.16.0
 urllib3==2.8.0
-uvicorn==0.56.0
+uvicorn==0.57.0
 uvloop==0.24.0
 vbuild==0.8.2
 wait_for2==0.4.1
