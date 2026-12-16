@@ -45,7 +45,7 @@ macholib==1.16.4
 markdown2==2.5.6
 MarkupSafe==3.0.4
 meteorjson==3.13.0
-multidict==7.2.1
+multidict==7.3.0
 nicegui==4.2.0
 opentelemetry-api==1.46.1
 orjson==3.13.0
@@ -69,7 +69,7 @@ pyobjc-framework-Quartz==13.1
 pyobjc-framework-Security==13.1
 pyobjc-framework-UniformTypeIdentifiers==13.1
 pyobjc-framework-WebKit==13.1
-pyparsing==3.3.3
+pyparsing==3.3.4
 python-dotenv==1.2.4
 python-engineio==4.15.3
 python-multipart==0.0.34
@@ -87,8 +87,8 @@ tinycss2==1.5.1
 truststore==0.10.5
 typing-inspection==0.4.5
 typing_extensions==4.16.0
-urllib3==2.8.0
-uvicorn==0.57.0
+urllib3==2.8.1
+uvicorn==0.58.0
 uvloop==0.24.0
 vbuild==0.8.2
 wait_for2==0.4.1
