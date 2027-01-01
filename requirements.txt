@@ -6,7 +6,7 @@ altgraph==0.17.5
 annotated-doc==0.0.7
 annotated-types==0.9.0
 anyio==4.17.0
-attrs==26.1.0
+attrs==26.2.0
 auto-py-to-exe==2.50.1
 beautifulsoup4==4.15.0
 bidict==0.24.1
@@ -22,7 +22,7 @@ customtkinter==6.0.0
 darkdetect==0.8.0
 docutils==0.23.2
 Eel==0.18.2
-fastapi==0.170.6
+fastapi==0.170.9
 frozenlist==1.8.0
 future==1.0.0
 gevent==26.9.0
@@ -55,7 +55,7 @@ playwright==1.66.1
 propcache==0.5.4
 proxy_tools==0.1.0
 pscript==0.7.7
-pycparser==3.12
+pycparser==3.13
 pydantic==2.14.4
 pydantic_core==2.50.5
 pyee==16.1.2
